@@ -61,3 +61,7 @@ nohup python cchess_alphazero/run.py --type distribute --distributed self >self-
 The output will be redirected to `self-play.out`.
 
 When you want to stop self-play, find process ids in the head of `self-play.out` and kill them each.
+
+## Live Status
+
+For live status, see http://alphazero.52coding.com.cn/
