@@ -28,4 +28,9 @@
 
 **加载权重方法**：把权重文件重新命名为 `model_best_weight.h5` 放入 `根目录\data\model` 文件夹下；若该目录下没有 `model_best_config.json` 文件，则还需从服务器下载该文件到此目录或从SelfPlay的`根目录\data\model`拷贝过来。
 
-下棋的棋谱保存在 `根目录\data\play_record`里，文件以`.qp`结尾，用文本编辑器打开即可；程序的日志在`根目录\logs\play.log`
+下棋的棋谱保存在 `根目录\data\play_record`里，文件以`.qp`结尾，用文本编辑器打开即可；程序的日志在`根目录\logs\play.log`.
+
+## 实时进展
+
+http://alphazero.52coding.com.cn/
+
