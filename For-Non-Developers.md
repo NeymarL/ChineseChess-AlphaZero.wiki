@@ -5,8 +5,8 @@
 ## Self-Play
 
 下载链接
-* [CPU版本](http://alphazero.52coding.com.cn/run_self_play-cpu.zip)
-* [GPU版本](http://alphazero.52coding.com.cn/run_self_play-gpu-cuda8.zip) 注：在安装CUDA8.0的机器上打的包，不知道没有安装CUDA或安装其他版本CUDA的机器能否正确运行
+* [CPU版本](https://pan.baidu.com/s/1tqOJNe2XYgbA5sxY6dzeFw)
+* GPU版本 注：在安装CUDA8.0的机器上打的包，不知道没有安装CUDA或安装其他版本CUDA的机器能否正确运行
 
 使用方法
 1. 解压到任意目录（若解压中出现文件错误请重新下载）
