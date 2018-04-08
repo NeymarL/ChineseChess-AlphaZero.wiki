@@ -1,0 +1,31 @@
+对于非开发者们，我用工具`cx_Freeze`把Python脚本打包成了`.exe`文件，但只在极少数的电脑测试过，不知稳定性如何，如遇到BUG，还请在Issue中反馈。
+
+## Self-Play
+
+下载链接（正在上传，稍后补上）
+* CPU版本
+* GPU版本
+
+使用方法
+1. 解压到任意目录
+2. 进入 `run_self_play` 文件夹
+3. 找到 `run_self_play.exe`，双击执行（刚开始需等1～2分钟从服务器下载最新权重）
+
+生成的对局数据在 `根目录\data\play_data`（自动上传）；程序的日志在`根目录\logs\main.log`
+
+## 下棋
+
+下载链接（正在上传，稍后补上）
+* CPU版本
+* GPU版本
+
+使用方法
+1. 解压到任意目录
+2. 进入 `play_games` 文件夹
+3. 找到 `play_games.exe`，双击执行
+4. 根据提示输入蒙特卡洛搜索次数（用GPU跑推荐800；CPU推荐200～400）
+5. 根据提示选择执红还是执黑：输入n执红（你先下）；输入y执黑（AI先下）
+
+**加载权重方法**：把权重文件重新命名为 `model_best_weight.h5` 放入 `根目录\data\model` 文件夹下；若该目录下没有 `model_best_config.json` 文件，则还需从服务器下载该文件到此目录或从SelfPlay的`根目录\data\model`拷贝过来。
+
+下棋的棋谱保存在 `根目录\data\play_record`里，文件以`.qp`结尾，用文本编辑器打开即可；程序的日志在`根目录\logs\play.log`
