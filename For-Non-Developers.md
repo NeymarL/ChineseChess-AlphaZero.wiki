@@ -6,7 +6,7 @@
 
 下载链接
 * [CPU版本](https://pan.baidu.com/s/1tqOJNe2XYgbA5sxY6dzeFw)
-* GPU版本 注：在安装CUDA8.0的机器上打的包，不知道没有安装CUDA或安装其他版本CUDA的机器能否正确运行
+* [GPU版本](https://pan.baidu.com/s/1olrm1CByoFmNQlHl1wWNow) 注：在安装CUDA8.0的机器上打的包，不知道没有安装CUDA或安装其他版本CUDA的机器能否正确运行
 
 使用方法
 1. 解压到任意目录（若解压中出现文件错误请重新下载）
@@ -17,8 +17,8 @@
 
 ## 下棋
 
-下载链接（正在上传，稍后补上）
-* CPU版本
+下载链接
+* [CPU版本](https://pan.baidu.com/s/1-8F0GZpqILxQx9t9P7PFiA)
 * GPU版本
 
 使用方法
