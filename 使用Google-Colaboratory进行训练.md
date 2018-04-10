@@ -17,8 +17,10 @@ Google Colaboratory提供了免费的Tesla K80 GPU来为我们训练神经网络
 
 3. 运行
 
-接下来就是两行代码的事情了, 复制粘贴下面代码：
+接下来就是四行代码的事情了, 复制粘贴下面代码：
 ```
+!pip install tqdm
+!rm -r ChineseChess-AlphaZero/
 !git clone -b distributed https://github.com/NeymarL/ChineseChess-AlphaZero.git
 !python ChineseChess-AlphaZero/colaboratory/run.py
 ```
