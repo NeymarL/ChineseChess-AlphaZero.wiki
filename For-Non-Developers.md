@@ -43,10 +43,10 @@ http://alphazero.52coding.com.cn/
 跑谱过程中，着法采用4位数字表示，如`0001`，每两位组成一个坐标（先横后纵），分别是移动起点坐标和移动终点坐标，即坐标系`00`的棋子挪到`01`的位置。
 
 红方坐标系如下：
-![red](http://alphazero.52coding.com.cn/red.png)
+![red](http://alphazero.52coding.com.cn/red1.png)
 
 黑方坐标系如下：
-![black](http://alphazero.52coding.com.cn/black.png)
+![black](http://alphazero.52coding.com.cn/black1.png)
 
 举例，上述棋面中：
 * 红方下`炮八平五`，对应的着法记录就是`7242`
