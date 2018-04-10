@@ -3,8 +3,8 @@ To help the project get stronger by running self-play training games on your own
 ## Download the code
 
 Download the code from https://github.com/NeymarL/ChineseChess-AlphaZero, e.g.
-* `git clone git@github.com:NeymarL/ChineseChess-AlphaZero.git` or
-* [download zip](https://github.com/NeymarL/ChineseChess-AlphaZero/archive/master.zip)
+* `git clone git@github.com:NeymarL/ChineseChess-AlphaZero.git && cd ChineseChess-AlphaZero && git pull origin distributed` or
+* [download zip](https://github.com/NeymarL/ChineseChess-AlphaZero/tree/distributed)
 
 ## Environment Configuration
 
