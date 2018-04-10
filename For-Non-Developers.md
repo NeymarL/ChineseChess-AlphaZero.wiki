@@ -36,7 +36,7 @@
 
 http://alphazero.52coding.com.cn/
 
-## 使用 Google Colaboratory 跑谱
+## 使用 Google Colaboratory （谷歌云）跑谱
 
 参见：https://github.com/NeymarL/ChineseChess-AlphaZero/wiki/%E4%BD%BF%E7%94%A8Google-Colaboratory%E8%BF%9B%E8%A1%8C%E8%AE%AD%E7%BB%83
 
