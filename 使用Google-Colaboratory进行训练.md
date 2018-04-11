@@ -2,7 +2,7 @@ Google Colaboratory提供了免费的Tesla K80 GPU来为我们训练神经网络
 
 1. 登录colaboratory
 
-打开网址：https://colab.research.google.com。登录google账号才能使用（自行注册）。
+打开网址：https://colab.research.google.com 。登录google账号才能使用（自行注册）。
 点击：文件->新建python3记事本
 
 ![create](http://alphazero.52coding.com.cn/create.png)
