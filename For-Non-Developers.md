@@ -5,13 +5,16 @@
 ## Self-Play
 
 下载链接
-* [CPU版本 v1.1](https://pan.baidu.com/s/1yaf3ycDTGEtax84LHFsiZg)
-* [GPU版本 v1.1](https://pan.baidu.com/s/1qTK9G_uRb8GwvmKNUM8G-g) 注：在安装CUDA8.0的机器上打的包，不知道没有安装CUDA或安装其他版本CUDA的机器能否正确运行
+* [CPU版本 v1.2](http://alphazero-1251776088.cossh.myqcloud.com/client/run_self_play-cpu-v1.2.zip)
+* [GPU版本 v1.2](http://alphazero-1251776088.cossh.myqcloud.com/client/run_self_play-gpu-v1.2.zip) 注：暂只支持N卡
 
 使用方法
 1. 解压到任意目录（若解压中出现文件错误请重新下载）
 2. 进入 `run_self_play` 文件夹
-3. 找到 `run_self_play.exe`，双击执行（刚开始需等1～2分钟从服务器下载最新权重）
+3. 找到 `run_self_play.exe`，双击执行
+4. 根据提示选择运行在哪块GPU上：只有一块输入0，运行在第二块输入1，第三块输入2。以此类推...若要同时在多个GPU上运行，只需多开几个`run_self_play.exe`，分别选择不同的GPU即可
+5. 根据提示选择运行线程数
+
 
 生成的对局数据在 `根目录\data\play_data`（自动上传）；程序的日志在`根目录\logs\main.log`
 
