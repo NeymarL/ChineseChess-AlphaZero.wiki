@@ -2,9 +2,9 @@
 
 对于非开发者们，我用工具`cx_Freeze`把Python脚本打包成了`.exe`文件，但只在极少数的电脑测试过，不知稳定性如何，如遇到BUG，还请在Issue中反馈。
 
-## Self-Play
+## Self-Play（跑谱）
 
-下载链接
+客户端下载链接
 * [CPU版本 v1.2](http://alphazero-1251776088.cossh.myqcloud.com/client/run_self_play-cpu-v1.2.zip)
 * [GPU版本 v1.2](http://alphazero-1251776088.cossh.myqcloud.com/client/run_self_play-gpu-v1.2.zip) 注：暂只支持N卡
 
