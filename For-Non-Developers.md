@@ -5,21 +5,23 @@
 ## Self-Play（跑谱）
 
 客户端下载链接
-* [CPU版本 v1.2](http://alphazero-1251776088.cossh.myqcloud.com/client/run_self_play-cpu-v1.2.zip)
-* [GPU版本 v1.2](http://alphazero-1251776088.cossh.myqcloud.com/client/run_self_play-gpu-v1.2.zip) 注：暂只支持N卡
+* [CPU版本 v1.3](http://download.52coding.com.cn/run_self_play-cpu-v1.3.zip)
+* [GPU版本 v1.3]() 注：暂只支持N卡
 
 使用方法
 1. 解压到任意目录（若解压中出现文件错误请重新下载）
 2. 进入 `run_self_play` 文件夹
 3. 找到 `run_self_play.exe`，双击执行
-4. 根据提示选择运行在哪块GPU上：只有一块输入0，运行在第二块输入1，第三块输入2。以此类推...若要同时在多个GPU上运行，只需多开几个`run_self_play.exe`，分别选择不同的GPU即可
-5. 根据提示选择运行线程数
+4. 根据提示输入用户名
+5. 根据提示选择运行在哪块GPU上：只有一块输入0，运行在第二块输入1，第三块输入2。以此类推...若要同时在多个GPU上运行，只需多开几个`run_self_play.exe`，分别选择不同的GPU即可
+6. 根据提示选择运行线程数
 
 
 生成的对局数据在 `根目录\data\play_data`（自动上传）；程序的日志在`根目录\logs\main.log`
 
 ## 下棋
 
+### 自制界面
 下载链接
 * [CPU版本](https://pan.baidu.com/s/1-8F0GZpqILxQx9t9P7PFiA)
 * [GPU版本](https://pan.baidu.com/s/1g-BFftInU70CpQnwqgxntg)
@@ -30,6 +32,19 @@
 3. 找到 `play_games.exe`，双击执行
 4. 根据提示输入蒙特卡洛搜索次数（用GPU跑推荐800；CPU推荐200～400）
 5. 根据提示选择执红还是执黑：输入n执红（你先下）；输入y执黑（AI先下）
+
+### UCI引擎
+
+下载链接
+* [CPU版本 v1.0](http://download.52coding.com.cn/engine-cpu-v1.0.zip)
+* [GPU版本 v1.0]()
+
+使用方法
+1. 解压到任意目录
+2. 引擎文件在 `engine-xpu-vx.x\uci.exe`
+
+注：暂只支持每步定时或指定深度搜索（深度=搜索次数），如下图所示：
+![eg](http://download.52coding.com.cn/mode.PNG)
 
 **加载权重方法**：把权重文件重新命名为 `model_best_weight.h5` 放入 `根目录\data\model` 文件夹下；若该目录下没有 `model_best_config.json` 文件，则还需从服务器下载该文件到此目录或从SelfPlay的`根目录\data\model`拷贝过来。
 
