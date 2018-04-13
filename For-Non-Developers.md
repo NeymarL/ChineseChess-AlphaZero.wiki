@@ -43,7 +43,7 @@
 1. 解压到任意目录
 2. 引擎文件在 `engine-xpu-vx.x\uci.exe`
 
-注：暂只支持每步定时或指定深度搜索（深度=搜索次数），如下图所示（测试软件：冰河4.0）：
+注：暂只支持每步定时或指定搜索深度（深度=搜索次数），如下图所示（测试软件：冰河4.0）：
 ![eg](http://download.52coding.com.cn/mode.PNG)
 
 **加载权重方法**：把权重文件重新命名为 `model_best_weight.h5` 放入 `根目录\data\model` 文件夹下；若该目录下没有 `model_best_config.json` 文件，则还需从服务器下载该文件到此目录或从SelfPlay的`根目录\data\model`拷贝过来。
