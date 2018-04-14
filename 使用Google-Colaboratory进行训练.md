@@ -36,3 +36,12 @@ Google Colaboratory提供了免费的Tesla K80 GPU来为我们训练神经网络
 ![bug](http://alphazero.52coding.com.cn/bug.png)
 
 感谢 轉身=☞处 提供教程
+
+## 评测
+评测运行的代码为：
+```
+!pip install tqdm
+!rm -r ChineseChess-AlphaZero/
+!git clone -b distributed https://github.com/NeymarL/ChineseChess-AlphaZero.git
+!python ChineseChess-AlphaZero/colaboratory/eval.py
+```
