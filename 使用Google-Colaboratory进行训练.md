@@ -45,3 +45,14 @@ Google Colaboratory提供了免费的Tesla K80 GPU来为我们训练神经网络
 !git clone -b distributed https://github.com/NeymarL/ChineseChess-AlphaZero.git
 !python ChineseChess-AlphaZero/colaboratory/eval.py
 ```
+
+## 自定义跑谱用户名
+
+用户名可以直接加在命令第四行 `run.py` 的后面（中间用空格分隔），如用户名叫 `root`，则执行的命令为：
+
+```
+!pip install tqdm
+!rm -r ChineseChess-AlphaZero/
+!git clone -b distributed https://github.com/NeymarL/ChineseChess-AlphaZero.git
+!python ChineseChess-AlphaZero/colaboratory/run.py root
+```
