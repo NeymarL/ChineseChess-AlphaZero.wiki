@@ -5,8 +5,8 @@
 ## Self-Play（跑谱）
 
 客户端下载链接
-* [CPU版本 v1.4](http://download.52coding.com.cn/run_self_play-cpu-v1.4.zip)
-* [GPU版本 v1.4](http://alphazero-1251776088.cossh.myqcloud.com/client/run_self_play-gpu-1.4.zip) 注：暂只支持N卡
+* [CPU版本 v1.5](http://download.52coding.com.cn/run_self_play-cpu-v1.5.zip)
+* [GPU版本 v1.4](http://alphazero-1251776088.cossh.myqcloud.com/client/run_self_play-gpu-v1.5.zip) 注：暂只支持N卡
 
 使用方法
 1. 解压到任意目录（若解压中出现文件错误请重新下载）
