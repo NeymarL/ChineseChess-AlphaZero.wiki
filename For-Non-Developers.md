@@ -36,17 +36,16 @@
 ### UCI引擎
 
 下载链接
-* [CPU版本 v1.0](http://download.52coding.com.cn/engine-cpu-v1.0.zip)
+* [CPU版本 v2.0](http://download.52coding.com.cn/alphazero-engine-cpu-v2.0.7z)
 * [GPU版本 v1.0](http://alphazero-1251776088.cossh.myqcloud.com/client/engine-gpu-v1.0.zip)
 
 使用方法
 1. 解压到任意目录
 2. 引擎文件在 `engine-xpu-vx.x\uci.exe`
 
-注：暂只支持每步定时或指定搜索深度（深度=搜索次数），如下图所示（测试软件：冰河4.0）：
-![eg](http://download.52coding.com.cn/mode.PNG)
+注：搜索深度 = 搜索次数x100，不支持限制搜索节点数，支持分析模式和比赛模式，测试软件：冰河4.0
 
-**加载权重方法**：把权重文件重新命名为 `model_best_weight.h5` 放入 `根目录\data\model` 文件夹下；若该目录下没有 `model_best_config.json` 文件，则还需从服务器下载该文件到此目录或从SelfPlay的`根目录\data\model`拷贝过来。
+**加载权重方法**：把权重文件重新命名为 `model_best_weight.h5` 放入 `根目录\data\model` 文件夹下。
 
 下棋的棋谱保存在 `根目录\data\play_record`里，文件以`.qp`结尾，用文本编辑器打开即可；程序的日志在`根目录\logs\play.log`.
 
