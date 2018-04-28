@@ -36,12 +36,12 @@
 ### UCI引擎
 
 下载链接
-* [CPU版本 v2.0](http://download.52coding.com.cn/alphazero-engine-cpu-v2.0.7z)
-* [GPU版本 v2.0](http://alphazero-1251776088.cossh.myqcloud.com/client/alphazero-engine-gpu-v2.0.7z)
+* [CPU版本 v2.1](http://download.52coding.com.cn/alphazero-engine-cpu-v2.1.7z)
+* [GPU版本 v2.1](http://download.52coding.com.cn/alphazero-engine-gpu-v2.1.7z)
 
 使用方法
 1. 解压到任意目录
-2. 引擎文件在 `engine-xpu-vx.x\uci.exe`
+2. 引擎文件在 `alphazero-engine-xpu-vx.x\alphazero.exe`
 
 注：搜索次数 = 搜索深度x100，不支持限制搜索节点数，支持分析模式和比赛模式，测试软件：冰河4.0
 
