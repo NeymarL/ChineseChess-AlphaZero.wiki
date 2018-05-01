@@ -5,8 +5,8 @@
 ## Self-Play（跑谱）
 
 客户端下载链接
-* [CPU版本 v1.91](http://download.52coding.com.cn/run_self_play-cpu-v1.91.7z)
-* [GPU版本 v1.91](http://download.52coding.com.cn/run_self_play-gpu-v1.91.7z) 注：暂只支持N卡
+* [CPU版本 v2.0](http://download.52coding.com.cn/run_self_play-cpu-v2.0.7z)
+* [GPU版本 v2.0](http://download.52coding.com.cn/run_self_play-gpu-v2.0.7z) 注：只支持N卡
 
 使用方法
 1. 解压到任意目录（若解压中出现文件错误请重新下载）
