@@ -51,10 +51,11 @@
 
 **注**：评测仅能从源码运行
 
-Linux
+Linux/Unix/macOS
 ```
 python cchess_alphazero/run.py --type distribute --elo --gpu '0'
 ```
+设置运行进程数直接修改 `cchess_alphazero/configs/distribute.py` 中的 `EvaluateConfig.max_processes`，默认是10.
 
 Windows
 ```
