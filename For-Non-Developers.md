@@ -1,6 +1,5 @@
 # 教程
 
-
 ## Self-Play（跑谱）
 
 客户端下载链接
@@ -48,9 +47,27 @@
 
 下棋的棋谱保存在 `根目录\data\play_record`里，文件以`.qp`结尾，用文本编辑器打开即可；程序的日志在`根目录\logs\play.log`.
 
-## 实时进展
+## 评测
 
-http://alphazero.52coding.com.cn/
+**注**：评测仅能从源码运行
+
+Linux
+```
+python cchess_alphazero/run.py --type distribute --elo --gpu '0'
+```
+
+Windows
+```
+python freeze/evaluate.py
+```
+
+Google Colaboratory
+```
+!pip install tqdm
+!rm -r ChineseChess-AlphaZero/
+!git clone -b distributed https://github.com/NeymarL/ChineseChess-AlphaZero.git
+!python ChineseChess-AlphaZero/colaboratory/eval.py
+```
 
 ## 使用 Google Colaboratory （谷歌云）跑谱
 
