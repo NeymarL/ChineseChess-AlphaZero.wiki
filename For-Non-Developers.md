@@ -1,6 +1,5 @@
-请参阅下面的说明，在自己的计算机上运行自我博弈程序来帮助AI变得更强大。这个项目完全取决于向您一样的用户捐赠他们的CPU和GPU时间来改善！
+# 教程
 
-对于非开发者们，我用工具`cx_Freeze`把Python脚本打包成了`.exe`文件，但只在极少数的电脑测试过，不知稳定性如何，如遇到BUG，还请在Issue中反馈。
 
 ## Self-Play（跑谱）
 
@@ -63,10 +62,10 @@ http://alphazero.52coding.com.cn/
 
 跑谱过程中，着法采用4位数字表示，如`0001`，每两位组成一个坐标（先横后纵），分别是移动起点坐标和移动终点坐标，即坐标系`00`的棋子挪到`01`的位置。
 
-红方坐标系如下（图片加载不全的见http://alphazero.52coding.com.cn/red.png ）：
+红方坐标系如下：
 ![red](http://alphazero.52coding.com.cn/red1.png)
 
-黑方坐标系如下（图片加载不全的见http://alphazero.52coding.com.cn/black.png ）：
+黑方坐标系如下：
 ![black](http://alphazero.52coding.com.cn/black1.png)
 
 举例，上述棋面中：
