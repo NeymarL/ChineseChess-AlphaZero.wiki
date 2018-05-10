@@ -10,3 +10,6 @@ If you want to join us to build the best chinese chess AI in the world:
 * For live status, see http://alphazero.52coding.com.cn/
 
 If you just want to play or train yourself, see README.md of the repo.
+
+---
+![logo](http://alphazero.52coding.com.cn/logo.png)
