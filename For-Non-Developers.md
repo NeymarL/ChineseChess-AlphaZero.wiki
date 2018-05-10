@@ -92,3 +92,5 @@ Google Colaboratory
 * 红方下`炮二平五`，对应的着法记录就是`7242`
 * 黑方下`马2进3`，对应的着法记录就是`7062`
 
+---
+![logo](http://alphazero.52coding.com.cn/logo.png)
