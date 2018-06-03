@@ -23,8 +23,8 @@
 
 ### 自制界面
 下载链接
-* [CPU版本](https://pan.baidu.com/s/1-8F0GZpqILxQx9t9P7PFiA)
-* [GPU版本](https://pan.baidu.com/s/1g-BFftInU70CpQnwqgxntg)
+* [CPU版本](https://pan.baidu.com/s/1MtdLooPJ24qqLlW8dOLyBg)
+* [GPU版本](https://pan.baidu.com/s/1uE_zmkn0x9Be_olRL9U9cQ)
 
 使用方法
 1. 解压到任意目录
