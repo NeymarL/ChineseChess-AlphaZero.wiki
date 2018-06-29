@@ -3,10 +3,8 @@
 ## Self-Play（跑谱）
 
 客户端下载链接
-* [CPU版本 v2.0](http://download.52coding.com.cn/run_self_play-cpu-v2.0.7z)
-* [GPU版本 v2.2](http://download.52coding.com.cn/run_self_play-gpu-v2.2.7z) 注：只支持N卡
-
-**说明**：如果电脑带有英伟达（Nvidia）的独立显卡，则下载GPU版本，否则下载CPU版本，查看方法[点此](https://jingyan.baidu.com/article/17bd8e5211edfd85aa2bb868.html)。
+* CPU版本（已停更）
+* [GPU版本 v2.2](http://download.52coding.com.cn/run_self_play-gpu-v2.3.7z) 注：只支持N卡
 
 **使用方法**
 1. 解压到任意目录（若解压中出现文件错误请重新下载）
