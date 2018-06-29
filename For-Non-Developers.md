@@ -4,7 +4,7 @@
 
 客户端下载链接
 * CPU版本（已停更）
-* [GPU版本 v2.2](http://download.52coding.com.cn/run_self_play-gpu-v2.3.7z) 注：只支持N卡
+* [GPU版本 v2.3](http://download.52coding.com.cn/run_self_play-gpu-v2.3.7z) 注：只支持N卡
 
 **使用方法**
 1. 解压到任意目录（若解压中出现文件错误请重新下载）
