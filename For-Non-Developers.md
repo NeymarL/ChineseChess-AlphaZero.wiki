@@ -4,7 +4,7 @@
 
 客户端下载链接
 * CPU版本（已停更）
-* [GPU版本 v2.3](http://download.52coding.com.cn/run_self_play-gpu-v2.3.7z) 注：只支持N卡
+* [GPU版本 v2.3](https://share.weiyun.com/555cSmH) 注：只支持N卡
 
 **使用方法**
 1. 解压到任意目录（若解压中出现文件错误请重新下载）
@@ -34,12 +34,12 @@
 ### UCI引擎
 
 下载链接
-* [CPU版本 v2.2](http://download.52coding.com.cn/alphazero-engine-cpu-v2.2.7z)
+* [CPU版本 v2.4](https://share.weiyun.com/5bZSwjq)
 * [GPU版本 v2.3](http://download.52coding.com.cn/alphazero-engine-gpu-v2.3.7z)
 
 使用方法
 1. 解压到任意目录
-2. 引擎文件在 `alphazero-engine-xpu-vx.x\alphazero.exe`
+2. 引擎文件在 `CCZero-Engine-xPU-Vx.x\CCZero.exe`
 
 注：搜索次数 = 搜索深度x100，不支持限制搜索节点数，支持分析模式和比赛模式，测试软件：冰河4.0
 
