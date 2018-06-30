@@ -35,7 +35,7 @@
 
 下载链接
 * [CPU版本 v2.4](https://share.weiyun.com/5bZSwjq)
-* [GPU版本 v2.3](http://download.52coding.com.cn/alphazero-engine-gpu-v2.3.7z)
+* [GPU版本 v2.4](https://share.weiyun.com/5RyAl4u)
 
 使用方法
 1. 解压到任意目录
