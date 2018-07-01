@@ -34,7 +34,7 @@
 ### UCI引擎
 
 下载链接
-* [CPU版本 v2.4](https://share.weiyun.com/5bZSwjq)
+* [CPU版本 v2.4](https://share.weiyun.com/5qGecVG)
 * [GPU版本 v2.4](https://share.weiyun.com/5RyAl4u)
 
 使用方法
