@@ -4,7 +4,7 @@
 
 客户端下载链接
 * CPU版本（已停更）
-* [GPU版本 v2.3](https://share.weiyun.com/5JCXxpy) 注：只支持N卡
+* [GPU版本 v2.4](https://share.weiyun.com/5Zr8Wdc) 注：只支持N卡
 
 **使用方法**
 1. 解压到任意目录（若解压中出现文件错误请重新下载）
@@ -35,7 +35,7 @@
 
 下载链接
 * [CPU版本 v2.4](https://share.weiyun.com/5bZSwjq)
-* [GPU版本 v2.4](https://share.weiyun.com/5qGecVG)
+* [GPU版本 v2.5](https://share.weiyun.com/5cK50Z4)
 
 使用方法
 1. 解压到任意目录
