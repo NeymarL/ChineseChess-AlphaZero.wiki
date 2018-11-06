@@ -29,10 +29,9 @@ Google Colaboratory提供了免费的Tesla K80 GPU来为我们训练神经网络
 
 注意事项:
 
-1. 不能关闭网页，关闭网页等于关闭colaboratory。
-2. google clolaboratory最长连接时间是十二个小时，如果你保持网页超过十二小时,你需要重新点击一下运行，让它再工作。
-3. 理论可以注册多个Google账号，打开几个不同窗口的浏览器页面，登录不同的账号，同时使用colaboratory。
-4. 如果出现下图错误，先把原来代码删掉，执行 `!rm -r ChineseChess-AlphaZero/`，再把上面两行代码粘进去执行。
+1. google clolaboratory最长连接时间是十二个小时，如果你保持网页超过十二小时,你需要重新点击一下运行，让它再工作。
+2. 理论可以注册多个Google账号，打开几个不同窗口的浏览器页面，登录不同的账号，同时使用colaboratory。
+3. 如果出现下图错误，先把原来代码删掉，执行 `!rm -r ChineseChess-AlphaZero/`，再把上面两行代码粘进去执行。
 ![bug](http://alphazero.52coding.com.cn/bug.png)
 
 感谢 轉身=☞处 提供教程
@@ -40,7 +39,7 @@ Google Colaboratory提供了免费的Tesla K80 GPU来为我们训练神经网络
 ## 评测
 评测运行的代码为：
 ```
-!pip install tqdm
+!pip install keras==2.0.9
 !rm -r ChineseChess-AlphaZero/
 !git clone -b distributed https://github.com/NeymarL/ChineseChess-AlphaZero.git
 !python ChineseChess-AlphaZero/colaboratory/eval.py
